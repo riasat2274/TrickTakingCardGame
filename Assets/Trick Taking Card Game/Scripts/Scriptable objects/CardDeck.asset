@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fc60328b156b704ea729d86efb22e6d, type: 3}
+  m_Name: CardDeck
+  m_EditorClassIdentifier: Assembly-CSharp::CardDeck
+  cards:
+  - {fileID: 287315970047736022, guid: 44754dd71a285834ab30c0a4f47f0ca0, type: 3}
+  - {fileID: 6004670703679924325, guid: b0478b603d905594aa3429438f70fe62, type: 3}
+  - {fileID: 4257398521812218343, guid: 336d9ec833c0c1c45846fecfcda10747, type: 3}
+  - {fileID: 4967023029239281111, guid: 29179a5f251e5994a9dae2da987b2c4b, type: 3}
+  - {fileID: 856231500159640865, guid: 9e963069ef77b104b816a8a5c3b2140b, type: 3}
+  - {fileID: 5843642333869354109, guid: 3170a1a2225cce546abe8042aade2c49, type: 3}
+  - {fileID: 4307392529843055232, guid: f37c85a68ee85384a8d4cb7373083ff8, type: 3}
+  - {fileID: 8738993903428963412, guid: 2991d0b5e6627644c89c7963df0da7a0, type: 3}
+  - {fileID: 1986628989693295701, guid: 969a3a9f5055433498b12806af74d585, type: 3}
+  - {fileID: 3356902570174718298, guid: e1de38c7ef3aede41ac614115137ae34, type: 3}
+  - {fileID: 8965366737627819772, guid: bf752063c31fdb841a9f944d203045ff, type: 3}
+  - {fileID: 2778337317548185578, guid: 80619928ad8d4e342bc201943b85a25d, type: 3}
+  - {fileID: 3703033359825749406, guid: 1f7f6d86efd6d8640926063359d14486, type: 3}
+  - {fileID: 4153117882068886306, guid: 400ff43d20222594990ce57f844efdd7, type: 3}
+  - {fileID: 653901522757907064, guid: a293791f56a52c7468514f95ca8bd1e3, type: 3}
+  - {fileID: 1154600095586959935, guid: 7312004537430a741b1f7f62cd1f283a, type: 3}
+  - {fileID: 8856976823158302760, guid: 2a4c4436b3be3594b9ba9b9cd0f539b1, type: 3}
+  - {fileID: 8501817354605770994, guid: d5ed9a4bab7458e4baf8f4887ad33144, type: 3}
+  - {fileID: 3624940105142698979, guid: 86da4ff79231cfa4d9f98dbc8b38b372, type: 3}
+  - {fileID: 2816471501647825526, guid: 7d476fd9c8145ef439dc535ebab48f67, type: 3}
+  - {fileID: 2463956735285514559, guid: 83f2e71c00d464e4e8dc3a8417674dfe, type: 3}
+  - {fileID: 1918889989890057776, guid: 197b68e0b26474445a43dd140b95d010, type: 3}
+  - {fileID: 2028207603118889987, guid: b8d7003543ac38e43882310f6d7a9c0f, type: 3}
+  - {fileID: 2627947414546747747, guid: 46147f1c8fff46a41961476ca7581fe6, type: 3}
